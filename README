@@ -1,140 +1,136 @@
-# 📱 Sports Stats App (Android)
+# 📱 Sports Stats App (Individual Sports)
 
-## 🚀 Overview
-
-Sports Stats App è un'applicazione Android progettata per **sportivi amatoriali** che vogliono monitorare, analizzare e migliorare le proprie performance tramite statistiche personalizzate.
-
-L'app è costruita con un'architettura scalabile per evolvere da:
-
-* 🟢 Amatori
-* 🟡 Semiprofessionisti *(futuro)*
-* 🔴 Professionisti *(futuro)*
+Applicazione Android per il tracciamento e l’analisi delle performance negli **sport individuali** come **crossfit, nuoto e tennis**.
 
 ---
 
-## 🎯 Obiettivi del Progetto
+## 🎯 Obiettivo
 
-* Raccolta dati sportivi personalizzati
-* Analisi statistica di base
-* Visualizzazione tramite dashboard
-* Esportazione dati (CSV)
-* Base per integrazione Machine Learning
+Fornire agli sportivi uno strumento semplice ma potente per:
 
----
-
-## 🧠 Funzionalità Principali (MVP)
-
-* ✔ Creazione profilo atleta
-* ✔ Creazione squadra
-* ✔ Inserimento partite/allenamenti
-* ✔ Inserimento statistiche
-* ✔ Calcolo statistiche:
-
-  * Media
-  * Totale
-  * Massimo
-  * Minimo
-* ✔ Dashboard semplice
-* ✔ Esportazione CSV
-* ✔ Salvataggio locale
+* Monitorare allenamenti
+* Analizzare progressi
+* Migliorare le performance nel tempo
 
 ---
 
-## ⚽ Sport Supportati (Versione Iniziale)
+## 🚀 Features (MVP)
 
-### Calcio
+* 👤 Creazione profilo atleta
+* 🏃 Selezione sport (crossfit, nuoto, tennis)
+* 📝 Inserimento sessioni di allenamento
+* 📊 Tracciamento performance:
 
-* Gol
-* Assist
-* Minuti giocati
-* Tiri
-* Passaggi
+  * Tempo
+  * Ripetizioni
+  * Carichi
+  * Statistiche match
+* 📈 Dashboard con grafici e progressi
+* 📤 Esportazione dati in CSV
 
-### Basket
+---
 
-* Punti
-* Rimbalzi
-* Assist
-* Turnover
-* Minuti
+## 🧠 Tipologie di Sport Supportati
 
-### Cricket (base)
+### 🏋️ Crossfit
 
-* Runs
-* Wickets
-* Balls
-* Run rate
+* Esercizi
+* Ripetizioni
+* Peso
+* Tempo (WOD)
+
+### 🏊 Nuoto
+
+* Distanza
+* Tempo
+* Stile
+* Velocità media
+
+### 🎾 Tennis
+
+* Match
+* Ace
+* Errori non forzati
+* Durata partita
+* Statistiche base
 
 ---
 
 ## 🏗️ Tech Stack
 
-* **Framework:** Flutter
-* **Linguaggio:** Dart
-* **IDE:** VSCodium
-* **Database:** SQLite
-* **Grafici:** fl_chart
-
-### Alternative possibili
-
-* React Native (JavaScript)
-* Android Native (Kotlin)
+* **Flutter (Dart)** → sviluppo cross-platform
+* **SQLite** → database locale
+* **fl_chart** → grafici e visualizzazioni
+* **VSCodium** → sviluppo
 
 ---
 
 ## 🧩 Architettura del Progetto
 
-```bash
+```
 lib/
-│
-├── main.dart
 │
 ├── models/
 │   ├── athlete.dart
-│   ├── match.dart
-│   └── statistic.dart
+│   ├── workout.dart
+│   └── performance.dart
 │
 ├── screens/
-│   ├── home_screen.dart
-│   ├── athlete_screen.dart
-│   ├── match_screen.dart
-│   ├── stats_screen.dart
-│   └── dashboard_screen.dart
-│
 ├── services/
-│   ├── database_service.dart
-│   ├── stats_service.dart
-│   └── export_service.dart
-│
 └── widgets/
-    ├── stat_card.dart
-    └── chart_widget.dart
 ```
 
 ---
 
-## 🗄️ Database (Schema Base)
+## 🗄️ Database
 
 Tabelle principali:
 
 * `athletes`
-* `teams`
-* `matches`
-* `player_stats`
 * `sports`
+* `workouts` (sessioni)
+* `performances` (metriche)
 
 ---
 
-## 🛠️ Setup del Progetto
+## 📈 Roadmap
 
-### Prerequisiti
+| Settimana | Attività             |
+| --------- | -------------------- |
+| 1         | Analisi requisiti    |
+| 2         | Setup progetto       |
+| 3         | Database             |
+| 4         | Inserimento sessioni |
+| 5         | Statistiche          |
+| 6         | Dashboard            |
+| 7         | Testing              |
+| 8         | Rilascio MVP         |
 
-* Flutter SDK
-* Dart
-* VSCodium (o VS Code)
-* Android SDK / Emulator
+---
 
-### Installazione
+## 📌 TODO
+
+* [ ] Setup progetto Flutter
+* [ ] UI base
+* [ ] Database SQLite
+* [ ] Inserimento allenamenti
+* [ ] Sistema statistiche
+* [ ] Dashboard grafici
+* [ ] Export CSV
+
+---
+
+## 🔮 Future Features
+
+* 🤖 Machine Learning per suggerimenti allenamento
+* ☁️ Sync cloud
+* 🔐 Autenticazione utente
+* ⌚ Integrazione wearable (Garmin, Apple Watch)
+* 👥 Condivisione risultati
+
+---
+
+## ⚙️ Setup del Progetto
 
 ```bash
 git clone https://github.com/tuo-username/sports-stats-app.git
@@ -145,97 +141,21 @@ flutter run
 
 ---
 
-## 📊 Roadmap
+## 🤝 Contributi
 
-### MVP (8 settimane)
-
-* [x] Definizione requisiti
-* [ ] Setup progetto Flutter
-* [ ] Database locale
-* [ ] Inserimento dati
-* [ ] Calcolo statistiche
-* [ ] Dashboard
-* [ ] Export CSV
-* [ ] Testing
-* [ ] Release MVP
-
----
-
-## 🤖 Futuro: Machine Learning
-
-L’app sarà integrata con modelli Python (tipo scikit-learn).
-
-### Architettura prevista
-
-```text
-Mobile App
-   ↓
-Database locale
-   ↓
-API / CSV export
-   ↓
-Backend Python (FastAPI)
-   ↓
-Machine Learning
-   ↓
-Risultati nell'app
-```
-
-### Possibili funzionalità
-
-* Predizione performance
-* Analisi trend
-* Classificazione giocatori
-* Suggerimenti allenamento
-
----
-
-## 📈 Sviluppi Futuri
-
-* Multi-sport completo
-* Confronto giocatori
-* Dashboard avanzate
-* Login e cloud sync
-* Integrazione wearable (GPS)
-* Ranking automatico giocatori
-
----
-
-## 🧪 Testing
-
-* Test manuali su inserimento dati
-* Verifica correttezza statistiche
-* Test esportazione CSV
-
----
-
-## 🤝 Contribuire
-
-Contributi benvenuti!
-
-1. Fork del progetto
-2. Crea un branch (`feature/nome-feature`)
-3. Commit delle modifiche
-4. Push
-5. Apri una Pull Request
+Pull request e suggerimenti sono benvenuti!
+Apri una issue per discutere nuove feature o miglioramenti.
 
 ---
 
 ## 📄 Licenza
 
-Questo progetto è distribuito sotto licenza MIT.
+MIT License
 
 ---
 
-## 📌 Stato del Progetto
+## 👨‍💻 Autore
 
-🟡 In sviluppo (MVP)
-
----
-
-## 👤 Autore
-
-* Nome: [Inserisci nome]
-* GitHub: https://github.com/tuo-username
+Progetto sviluppato da [Tuo Nome]
 
 ---
