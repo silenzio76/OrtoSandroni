@@ -1,0 +1,241 @@
+# 📱 Sports Stats App (Android)
+
+## 🚀 Overview
+
+Sports Stats App è un'applicazione Android progettata per **sportivi amatoriali** che vogliono monitorare, analizzare e migliorare le proprie performance tramite statistiche personalizzate.
+
+L'app è costruita con un'architettura scalabile per evolvere da:
+
+* 🟢 Amatori
+* 🟡 Semiprofessionisti *(futuro)*
+* 🔴 Professionisti *(futuro)*
+
+---
+
+## 🎯 Obiettivi del Progetto
+
+* Raccolta dati sportivi personalizzati
+* Analisi statistica di base
+* Visualizzazione tramite dashboard
+* Esportazione dati (CSV)
+* Base per integrazione Machine Learning
+
+---
+
+## 🧠 Funzionalità Principali (MVP)
+
+* ✔ Creazione profilo atleta
+* ✔ Creazione squadra
+* ✔ Inserimento partite/allenamenti
+* ✔ Inserimento statistiche
+* ✔ Calcolo statistiche:
+
+  * Media
+  * Totale
+  * Massimo
+  * Minimo
+* ✔ Dashboard semplice
+* ✔ Esportazione CSV
+* ✔ Salvataggio locale
+
+---
+
+## ⚽ Sport Supportati (Versione Iniziale)
+
+### Calcio
+
+* Gol
+* Assist
+* Minuti giocati
+* Tiri
+* Passaggi
+
+### Basket
+
+* Punti
+* Rimbalzi
+* Assist
+* Turnover
+* Minuti
+
+### Cricket (base)
+
+* Runs
+* Wickets
+* Balls
+* Run rate
+
+---
+
+## 🏗️ Tech Stack
+
+* **Framework:** Flutter
+* **Linguaggio:** Dart
+* **IDE:** VSCodium
+* **Database:** SQLite
+* **Grafici:** fl_chart
+
+### Alternative possibili
+
+* React Native (JavaScript)
+* Android Native (Kotlin)
+
+---
+
+## 🧩 Architettura del Progetto
+
+```bash
+lib/
+│
+├── main.dart
+│
+├── models/
+│   ├── athlete.dart
+│   ├── match.dart
+│   └── statistic.dart
+│
+├── screens/
+│   ├── home_screen.dart
+│   ├── athlete_screen.dart
+│   ├── match_screen.dart
+│   ├── stats_screen.dart
+│   └── dashboard_screen.dart
+│
+├── services/
+│   ├── database_service.dart
+│   ├── stats_service.dart
+│   └── export_service.dart
+│
+└── widgets/
+    ├── stat_card.dart
+    └── chart_widget.dart
+```
+
+---
+
+## 🗄️ Database (Schema Base)
+
+Tabelle principali:
+
+* `athletes`
+* `teams`
+* `matches`
+* `player_stats`
+* `sports`
+
+---
+
+## 🛠️ Setup del Progetto
+
+### Prerequisiti
+
+* Flutter SDK
+* Dart
+* VSCodium (o VS Code)
+* Android SDK / Emulator
+
+### Installazione
+
+```bash
+git clone https://github.com/tuo-username/sports-stats-app.git
+cd sports-stats-app
+flutter pub get
+flutter run
+```
+
+---
+
+## 📊 Roadmap
+
+### MVP (8 settimane)
+
+* [x] Definizione requisiti
+* [ ] Setup progetto Flutter
+* [ ] Database locale
+* [ ] Inserimento dati
+* [ ] Calcolo statistiche
+* [ ] Dashboard
+* [ ] Export CSV
+* [ ] Testing
+* [ ] Release MVP
+
+---
+
+## 🤖 Futuro: Machine Learning
+
+L’app sarà integrata con modelli Python (tipo scikit-learn).
+
+### Architettura prevista
+
+```text
+Mobile App
+   ↓
+Database locale
+   ↓
+API / CSV export
+   ↓
+Backend Python (FastAPI)
+   ↓
+Machine Learning
+   ↓
+Risultati nell'app
+```
+
+### Possibili funzionalità
+
+* Predizione performance
+* Analisi trend
+* Classificazione giocatori
+* Suggerimenti allenamento
+
+---
+
+## 📈 Sviluppi Futuri
+
+* Multi-sport completo
+* Confronto giocatori
+* Dashboard avanzate
+* Login e cloud sync
+* Integrazione wearable (GPS)
+* Ranking automatico giocatori
+
+---
+
+## 🧪 Testing
+
+* Test manuali su inserimento dati
+* Verifica correttezza statistiche
+* Test esportazione CSV
+
+---
+
+## 🤝 Contribuire
+
+Contributi benvenuti!
+
+1. Fork del progetto
+2. Crea un branch (`feature/nome-feature`)
+3. Commit delle modifiche
+4. Push
+5. Apri una Pull Request
+
+---
+
+## 📄 Licenza
+
+Questo progetto è distribuito sotto licenza MIT.
+
+---
+
+## 📌 Stato del Progetto
+
+🟡 In sviluppo (MVP)
+
+---
+
+## 👤 Autore
+
+* Nome: [Inserisci nome]
+* GitHub: https://github.com/tuo-username
+
+---
